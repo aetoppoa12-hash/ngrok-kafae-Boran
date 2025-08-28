@@ -1,0 +1,208 @@
+{
+  "coffee": [
+    {
+      "id": 1,
+      "name": "เอสเพรสโซ่",
+      "description": "กาแฟเข้มข้นแบบดั้งเดิม",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/eatspeso.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "intensity": ["เข้มน้อย", "เข้มปกติ", "เข้มมาก"]
+      }
+    },
+    {
+      "id": 2,
+      "name": "อเมริกาโน่",
+      "description": "เอสเพรสโซ่ผสมน้ำร้อน",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/america.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 3,
+      "name": "คาปูชิโน่",
+      "description": "เอสเพรสโซ่กับนมร้อนและโฟมนม",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/capucino.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 4,
+      "name": "ลาเต้",
+      "description": "เอสเพรสโซ่กับนมร้อนและโฟมนมบาง",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/lateh.webp",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 5,
+      "name": "มอคค่า",
+      "description": "เอสเพรสโซ่กับช็อกโกแลตและนม",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/morca.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 6,
+      "name": "กาแฟโบราณ",
+      "description": "กาแฟโบราณหอมอร่อย",
+      "price": 45,
+      "category": "coffee",
+      "image": "images/kafaeboran.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 21,
+      "name": "โอเลื้ยง",
+      "description": "โอเลื้ยงหวานเข้ม",
+      "price": 25,
+      "category": "coffee",
+      "image": "images/Oleng.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 22,
+      "name": "ชามะนาว",
+      "description": "ชามะนาวเปรี้ยวสดชื้น",
+      "price": 25,
+      "category": "coffee",
+      "image": "images/lemonter.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "intensity": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    }
+  ],
+  "milkandchocolate": [
+    {
+      "id": 7,
+      "name": "ชาไทย",
+      "description": "ชาไทยแท้รสชาติเข้มข้น",
+      "price": 30,
+      "category": "milkandchocolate",
+      "image": "images/chathai.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 8,
+      "name": "ชาเขียว",
+      "description": "ชาเขียวจากญี่ปุ่น รสชาติหอมละมุน",
+      "price": 25,
+      "category": "milkandchocolate",
+      "image": "images/greentea.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    },
+    {
+      "id": 9,
+      "name": "นมชมพู",
+      "description": "นมชมพูหวานละมุล",
+      "price": 25,
+      "category": "milkandchocolate",
+      "image": "images/pnikmilk.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 10,
+      "name": "นมสด",
+      "description": "นมสดอร่อย",
+      "price": 20,
+      "category": "milkandchocolate",
+      "image": "images/milk.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["ไม่หวาน", "หวานน้อย", "หวานปกติ", "หวานมาก"],
+        "hot": ["เย็น"]
+      }
+    }
+  ],
+  "Juiceandsoda": [
+    {
+      "id": 11,
+      "name": "น้ำแดงโซดา",
+      "description": "น้ำแดงโซดาซ่าหวานฉ่ำ",
+      "price": 20,
+      "category": "่Juiceandsoda",
+      "image": "images/red-soda-water.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": [ "หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 12,
+      "name": "น้ำสตอเบอร์รี่",
+      "description": "น้ำสตอเบอร์รี่เปรี้ยวหวาน",
+      "price": 25,
+      "category": "่Juiceandsoda",
+      "image": "images/Strawberry-juice.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 13,
+      "name": "น้ำเขียวโซดา",
+      "description": "น้ำเขียวโซดาซ่าหวานฉ่ำ",
+      "price": 25,
+      "category": "่Juiceandsoda",
+      "image": "images/greensoda.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    },
+    {
+      "id": 14,
+      "name": "น้ำองุ่น",
+      "description": "น้ำองุ่นหวานฉ่ำ",
+      "price": 20,
+      "category": "่Juiceandsoda",
+      "image": "images/grape-juice.jpg",
+      "options": {
+        "size": ["เล็ก", "ถุง"],
+        "sweetness": ["หวานน้อย", "หวานปกติ", "หวานมาก"]
+      }
+    }
+  ]
+}
